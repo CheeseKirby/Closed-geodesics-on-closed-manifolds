@@ -1,0 +1,21 @@
+StableLength.lean
+'StableLength.finitely_many_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StableLength.isolate_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StableLength.critical_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StableLength.eventually_minimizing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Shift.lean
+'GeodesicShift.orbit_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+PowerCount.lean
+'ClosedGeodesicCount.count_conjugates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedGeodesicCount.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiniteCentralizers.lean
+'PeriodicCentralizer.no_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodAverage.lean
+'GeodesicPeriodAverage.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalTransport.lean
+'GeodesicLocalTransport.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Width.lean
+'GeodesicWidth.width' depends on axioms: [propext, Classical.choice, Quot.sound]

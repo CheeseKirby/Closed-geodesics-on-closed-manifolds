@@ -1,0 +1,2 @@
+OMA guard: ok
+'OMA.R_mo_414063_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
